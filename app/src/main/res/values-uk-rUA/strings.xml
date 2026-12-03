@@ -586,7 +586,7 @@
     <string name="home_app_info_mount_replaced_description">Інша версія замінила змонтований застосунок, тому патч більше не застосовується. Відновлення поверне пропатчену версію</string>
     <string name="home_app_info_mount_replaced_by_play_store_description">Google Play оновив змонтований застосунок, тому патч більше не застосовується. Відновлення поверне пропатчену версію. Вимкніть для нього автооновлення в Google Play, щоб він залишався пропатченим</string>
     <string name="app_links_title">Підтримувані вебпосилання</string>
-    <string name="app_links_description">На Android 12+ посилання на підтримувані домени за замовчуванням відкриваються у браузері, якщо їх не схвалено</string>
+    <string name="app_links_description">На Android 12+ посилання на підтримувані домени типово відкриваються у браузері, якщо їх не схвалено</string>
     <string name="app_links_unverified_banner_title">Вебпосилання не підтверджено</string>
     <string name="app_links_unverified_banner_description">Підтримувані вебпосилання наразі відкриваються у браузері замість цього застосунку</string>
     <string name="app_links_enable_auto">Увімкнути автоматично</string>
@@ -898,7 +898,7 @@
     <string name="settings_appearance_games_button">Кнопка \"Ігри\"</string>
     <string name="settings_appearance_games_button_description">Показує кнопку міні ігор під час патчингу та на екрані результату</string>
     <string name="settings_appearance_app_card_colors">Кольори карток</string>
-    <string name="settings_appearance_app_card_colors_default">Стандартний</string>
+    <string name="settings_appearance_app_card_colors_default">Типовий</string>
     <string name="settings_appearance_app_card_colors_default_description">Надати кожному застосунку та джерелу власний колір</string>
     <string name="settings_appearance_app_card_colors_accent">Акцентний</string>
     <string name="settings_appearance_app_card_colors_accent_description">Використовувати акцентний колір застосунку для карток застосунків та джерел</string>
@@ -915,7 +915,7 @@
     <!-- Settings - Appearance Tab - App Icon Selector -->
     <string name="settings_appearance_app_icon_selector_title">Значок застосунку</string>
     <string name="settings_appearance_app_icon_selector_description">Як Morphe виглядає на головному екрані та в списку застосунків</string>
-    <string name="settings_appearance_app_icon_default">Стандартний</string>
+    <string name="settings_appearance_app_icon_default">Типовий</string>
     <string name="settings_appearance_app_icon_light_2">Небо</string>
     <string name="settings_appearance_app_icon_light_3">Захід сонця</string>
     <string name="settings_appearance_app_icon_light_4">Лаванда</string>
@@ -1195,11 +1195,11 @@ morphe_header_custom_dark.png
     <string name="settings_system_notifications_description">Як Morphe інформує вас</string>
     <string name="settings_system_notifications_success_sound">Звук успіху</string>
     <string name="settings_system_notifications_error_sound">Звук завершення</string>
-    <string name="settings_system_notifications_sound_default">Стандартний</string>
+    <string name="settings_system_notifications_sound_default">Типовий</string>
     <string name="settings_system_notifications_sound_picker_title">Оберіть джерело звуку</string>
     <string name="settings_system_notifications_sound_pick_ringtone">Системні звуки</string>
     <string name="settings_system_notifications_sound_pick_file">Вибрати з файлів</string>
-    <string name="settings_system_notifications_sound_reset">Скинути до стандартного</string>
+    <string name="settings_system_notifications_sound_reset">Скинути до типового</string>
     <string name="settings_system_notifications_ringtone_picker_title">Вибрати мелодію</string>
     <!-- Settings - System Tab - Import and Export Section -->
     <string name="settings_system_signing_key">Ключ підпису</string>
